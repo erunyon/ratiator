@@ -1,0 +1,22 @@
+{
+  "lang": "en",
+  "dir": "ltr",
+  "name": "Ratiator",
+  "short_name": "Ratiator",
+  "start_url": "/",
+  "display": "minimal-ui",
+  "theme_color": "#111",
+  "background_color": "#333",
+  "icons": [
+    {
+      "src": "/ratio-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/ratio-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
